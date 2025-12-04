@@ -1,0 +1,1 @@
+Free version: no cron, no workers. Manual predictions only.
